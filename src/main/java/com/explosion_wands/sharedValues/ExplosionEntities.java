@@ -1,5 +1,7 @@
 package com.explosion_wands.sharedValues;
 
+import com.explosion_wands.mixin.LargeFireballMixin;
+
 public class ExplosionEntities {
     private ExplosionEntities() {}
 
@@ -47,4 +49,5 @@ public class ExplosionEntities {
 
     public static int minRandomEntity = 1;
     public static int maxRandomEntity = spawnedEntities;
+
 }
