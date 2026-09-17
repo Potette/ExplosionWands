@@ -7,6 +7,7 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EntityTypes;
+import net.minecraft.world.entity.PositionPath;
 import net.minecraft.world.entity.item.PrimedTnt;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
@@ -51,11 +52,11 @@ public class TNTChickenWand extends Item {
             if(blockHitResult.getType() != HitResult.Type.BLOCK) {
                 Vec3 customTntInAirPosition = player.position().add(addedXDir, addedYDir, addedZDir)
                         .add(playerLookDir.scale(scale));
-                customTnt.moveOrInterpolateTo(customTntInAirPosition);
+                customTnt.moveOrInterpolateTo(PositionPath.of(customTntInAirPosition));
             } else {
                 //Does not work if it's at the very corner of a block, but it's more than good enough
                 Vec3 customTntInAirPosition = blockHitResult.getLocation();
-                customTnt.moveOrInterpolateTo(customTntInAirPosition);
+                customTnt.moveOrInterpolateTo(PositionPath.of(customTntInAirPosition));
             }
             customTnt.setDeltaMovement(playerLookDir.scale(velocity));
 

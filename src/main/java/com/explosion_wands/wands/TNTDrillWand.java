@@ -5,6 +5,7 @@ import com.explosion_wands.entity.ModEntities;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.PositionPath;
 import net.minecraft.world.entity.item.PrimedTnt;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
@@ -42,10 +43,10 @@ public class TNTDrillWand extends Item {
             if (blockHitResult.getType() == HitResult.Type.BLOCK) {
                 Vec3 customTntInAirPosition = player.position().add(addedXDir, addedYDir, addedZDir)
                         .add(playerLookDir.scale(scale));
-                customTnt.moveOrInterpolateTo(customTntInAirPosition);
+                customTnt.moveOrInterpolateTo(PositionPath.of(customTntInAirPosition));
             } else {
                 Vec3 customTntInAirPosition = blockHitResult.getLocation();
-                customTnt.moveOrInterpolateTo(customTntInAirPosition);
+                customTnt.moveOrInterpolateTo(PositionPath.of(customTntInAirPosition));
             }
             customTnt.setDeltaMovement(playerLookDir.scale(velocity));
             customTnt.setDiscardOnFirstUse(discardOnFirstUse);

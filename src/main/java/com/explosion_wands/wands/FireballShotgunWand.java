@@ -3,6 +3,7 @@ package com.explosion_wands.wands;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.entity.PositionPath;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.world.entity.projectile.hurtingprojectile.LargeFireball;
@@ -53,7 +54,7 @@ public class FireballShotgunWand extends Item {
                             .add(playerStartDirRight.scale((playerStartDirRightScale))) //left/right
                             .add(directlyUp.scale(directlyUpScale)); //up/down
                     //Sets the fireball's position
-                    fireballAir.moveOrInterpolateTo(fireballInAirPosition);
+                    fireballAir.moveOrInterpolateTo(PositionPath.of(fireballInAirPosition));
                 }
                 if(blockHitResult.getType() == HitResult.Type.BLOCK) {
                     Vec3 fireballInAirPosition = blockHitResult.getLocation() //in front
@@ -61,7 +62,7 @@ public class FireballShotgunWand extends Item {
                             .add(playerStartDirRight.scale((playerStartDirRightScale))) //left/right
                             .add(playerStartDirRightBlockHitX, playerStartDirRightBlockHitY, playerStartDirRightBlockHitZ); //up/down
                     //Sets the fireball's position
-                    fireballAir.moveOrInterpolateTo(fireballInAirPosition);
+                    fireballAir.moveOrInterpolateTo(PositionPath.of(fireballInAirPosition));
                 }
                 //Set's the fireball's velocity
                 fireballAir.setDeltaMovement(playerStartDirForward.scale(velocity));

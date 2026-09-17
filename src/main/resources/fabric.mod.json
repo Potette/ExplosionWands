@@ -9,7 +9,7 @@
 	],
 	"contact": {
 		"homepage": "https://modrinth.com/mod/explosion-wands",
-		"sources": "https://github.com/Potat001/ExplosionWands"
+		"sources": "https://github.com/Potette/ExplosionWands"
 	},
 	"license": "CC0-1.0",
 	"icon": "icon.png",
@@ -26,8 +26,8 @@
 		"explosion_wands.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.19.3",
-		"minecraft": "~26.2",
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
 		"java": ">=25",
 		"fabric-api": "*"
 	},

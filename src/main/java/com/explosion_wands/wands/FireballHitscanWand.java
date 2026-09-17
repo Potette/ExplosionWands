@@ -8,6 +8,7 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.PositionPath;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.world.entity.projectile.ProjectileUtil;
@@ -103,7 +104,7 @@ public class FireballHitscanWand extends Item {
                 //Changes the fireball's position to the position of the entity we clicked on
                 Vec3 fireballOnEntityPosition = targetEntity.position();
                 //Teleports the fireball into the entity
-                fireballAir.moveOrInterpolateTo(fireballOnEntityPosition);
+                fireballAir.moveOrInterpolateTo(PositionPath.of(fireballOnEntityPosition));
                 //Filters out entities by if they're living (mobs) or non-living, like
                 //falling blocks and boats
                 if(entityHitResult.getEntity() instanceof LivingEntity) {

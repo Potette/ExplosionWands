@@ -2,6 +2,7 @@ package com.explosion_wands.wands;
 
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.entity.PositionPath;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.world.entity.projectile.hurtingprojectile.LargeFireball;
@@ -38,12 +39,12 @@ public class FireballWand extends Item {
             Vec3 fireballInAirPosition = player.position().add(addedXDir, addedYDir, addedZDir)
                     .add(playerLookDir.scale(scale));
             //Sets the fireball's position
-            fireballAir.moveOrInterpolateTo(fireballInAirPosition);
+            fireballAir.moveOrInterpolateTo(PositionPath.of(fireballInAirPosition));
         } else {
             //Does not work if it's at the very corner of a block, but it's more than good enough
             Vec3 fireballInAirPosition = blockHitResult.getLocation();
             //Sets the fireball's position
-            fireballAir.moveOrInterpolateTo(fireballInAirPosition);
+            fireballAir.moveOrInterpolateTo(PositionPath.of(fireballInAirPosition));
         }
         //Set's the fireball's velocity
         fireballAir.setDeltaMovement(playerLookDir.scale(velocity));
