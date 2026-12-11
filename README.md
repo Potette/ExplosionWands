@@ -11,6 +11,8 @@ even while testing it my own laptop and one of my relative's Macs. But still...
 spamming it heavily will make the server crawl to a halt and make your fps
 plummet until it's done. Using the mod extensively on one world seems to also
 degrade the performance over time, which doesn't seem to be anything I can really fix.
+One fix seems to be restarting the world/server when it becomes too laggy,
+so might be worth giving that a shot.
 
 The mod does, however, work as expected on singleplayer and multiplayer servers,
 so... have fun with it your own way ^^

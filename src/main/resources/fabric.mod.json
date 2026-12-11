@@ -5,7 +5,7 @@
 	"name": "Explosion Wands",
 	"description": "A fun mod that adds a variety of explosion wands to the game. Use at your own discretion!",
 	"authors": [
-		"Potat"
+		"Potette"
 	],
 	"contact": {
 		"homepage": "https://modrinth.com/mod/explosion-wands",
@@ -26,8 +26,8 @@
 		"explosion_wands.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.19.5",
-		"minecraft": "~26.3",
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*"
 	},
