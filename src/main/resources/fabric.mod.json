@@ -5,7 +5,7 @@
 	"name": "Explosion Wands",
 	"description": "A fun mod that adds a variety of explosion wands to the game. Use at your own discretion!",
 	"authors": [
-		"Potat"
+		"Potette"
 	],
 	"contact": {
 		"homepage": "https://modrinth.com/mod/explosion-wands",
@@ -17,10 +17,14 @@
 	"entrypoints": {
 		"main": [
 			"com.explosion_wands.initialization.ModInitialization"
+
 		],
 		"client": [
 			"com.explosion_wands.client.ClientInitialization"
-		]
+		],
+			"modmenu": [
+				"com.explosion_wands.sharedValues.ModMenuIntegration"
+			]
 	},
 	"mixins": [
 		"explosion_wands.mixins.json"

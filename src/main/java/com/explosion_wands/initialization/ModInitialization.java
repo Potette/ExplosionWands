@@ -102,5 +102,6 @@ public class ModInitialization implements ModInitializer {
 
         //CUSTOM TNT
         ModEntities.init();
+
     }
 }
