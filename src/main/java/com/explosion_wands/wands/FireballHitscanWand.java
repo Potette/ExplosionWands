@@ -1,5 +1,6 @@
 package com.explosion_wands.wands;
 
+import com.explosion_wands.sharedValues.ModMenuConfiguration;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.DustParticleOptions;
 import net.minecraft.server.level.ServerLevel;
@@ -44,8 +45,8 @@ public class FireballHitscanWand extends Item {
         int inflate = 100;
         int explosionPowerAir = 10;
         //Think it's fair and more fun to make the explosion power much higher when clicking on entities
-        float explosionPowerEntity = 50F;
-        float explosionPowerOther = 30F;
+        float explosionPowerEntity = ModMenuConfiguration.explosionPowerEntityHitscan;
+        float explosionPowerOther = ModMenuConfiguration.explosionPowerOtherHitscan;
         int particleColor1 = 16711680;
         int particleColor2 = 500000;
         int particleColor3 = 3000;

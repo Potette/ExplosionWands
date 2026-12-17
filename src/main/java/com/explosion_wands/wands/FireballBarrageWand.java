@@ -35,7 +35,7 @@ public class FireballBarrageWand {
         double amplitude = 15;
         int fireballAmount = ModMenuConfiguration.fireballAmountBarrageWand;
         int newFireballAmount = fireballAmount / 2;
-        int explosionPower = 10;
+        int explosionPower = ModMenuConfiguration.explosionPowerBarrageWand;
         //Direction the fireballs will head towards, and the speed of the fireballs
         double xDir = 0;
         double yDir = -2;
